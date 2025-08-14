@@ -1,0 +1,14 @@
+<view class="app-container">
+  <view class="gyro ren-wu" style="transform: translateX({{layers.renwu.translateX}}rpx) translateY({{layers.renwu.translateY}}rpx) translateZ({{layers.renwu.translateZ}}rpx) scale(1);left: -3%;">
+    <image mode="heightFix" src="../../image/xue-ren.jpg" alt="" />
+  </view>
+  <view class="gyro xue-hua" style="transform: translateX({{layers.xuehua.translateX}}rpx) translateY({{layers.xuehua.translateY}}rpx) translateZ({{layers.xuehua.translateZ}}rpx) scale(1.3);">
+    <image src="../../image/xue-hua.jpg" alt="" />
+  </view>
+  <view class="gyro yang-guang" style="transform: translateX({{layers.yanghuang.translateX}}rpx) translateY({{layers.yanghuang.translateY}}rpx) translateZ({{layers.yanghuang.translateZ}}rpx);">
+    <image src="../../image/yang-guang.jpg" alt="" />
+  </view>
+  <view class="gyro guang-xian" style="transform: translateX({{layers.guangxian.translateX}}rpx) translateY({{layers.guangxian.translateY}}rpx) translateZ({{layers.guangxian.translateZ}}rpx) scale(1.2);">
+    <image src="../../image/guang-xian.jpg" alt="" />
+  </view>
+</view>
